@@ -1,0 +1,146 @@
+body {
+  scroll-behavior: smooth;
+  font-family: 'Inter', sans-serif;
+  background-color: #c8c8c8;
+}
+.navbar .nav-link {
+  color: #333;
+  margin-left: 1rem;
+  font-weight: 500;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #007bff;
+}
+
+
+/* HERO SECTION */
+.hero-section h1{
+  font-size: 18rem;
+}
+
+@media (max-width: 426px) {
+  .hero-section h1{
+  font-size: 5.5rem !important;
+}
+}
+
+@media (max-width: 768px) {
+  .hero-section h1{
+  font-size: 10rem;
+}
+}
+
+/* TRUSTED BY SECTION */
+.logo-marquee {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  height: 100px;
+}
+.logo-track {
+  display: flex;
+  width: max-content;
+}
+.logo {
+  width: 250px;
+}
+
+
+/* ABOUT US SECTION */
+.aboutus-section h1{
+  font-size: 6rem;
+  font-weight: 500;
+}
+
+@media (max-width: 426px) {
+  .aboutus-section h1{
+  font-size: 4.3rem !important;
+}
+}
+
+.social-icon{
+  max-width: 40px;
+}
+
+
+/* CASE STUDIES SECTION */
+.case-studies-section {
+  background-color: #f8f9fa;
+}
+.case-studies-section h1{
+  font-size: 10vh;
+}
+.case-studies-section .card {
+  background-color: black;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 12px;
+}
+.case-studies-section .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+.case-studies-section .card-img-top {
+  border-top-left-radius: 12px;
+  border-top-right-radius: 12px;
+  height: 80vh;
+  object-fit: cover;
+}
+.image-wrapper {
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+}
+.case-image {
+  width: 100%;
+  transform: scale(0);
+  transition: none !important
+}
+
+
+
+/* MARKETING SOLUTIONS SECTION */
+
+.marketing-section{
+  overflow: hidden;
+}
+.marketing-section h2 {
+  font-size: 6rem;
+  font-weight: 500;
+  line-height: 1.1;
+}
+.marketing-solutions-paragraph{
+  justify-self: center;
+}
+.solution-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #ffffff;
+}
+
+@media (max-width: 767px) {
+  .marketing-section h2 {
+    font-size: 2rem;
+  }
+}
+
+/* LOGO RING SECTION */
+.logo-ring {
+  position: relative;
+  width: 400px;
+  height: 400px;
+  margin: auto;
+  transition: transform 0.1s linear;
+}
+
+.circle-img {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  transition: width 0.2s ease, height 0.2s ease;
+  transform: translate(-50%, -50%);
+}
+
+
